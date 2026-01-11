@@ -1,0 +1,94 @@
+/* style de la page arene */
+        /* Slots de combat */
+        .battle-slot {
+            height: 450px;
+            background: #ffffff;
+            border: 3px dashed #cbd5e0;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+
+        .slot-content {
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .placeholder-text {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #edf2f7;
+            text-transform: uppercase;
+        }
+
+        /* Le bouton VS */
+        .vs-circle {
+            width: 80px;
+            height: 80px;
+            background: #2d3748;
+            color: white;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid #fff;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .vs-text {
+            font-size: 1.5rem;
+            font-weight: 900;
+            font-style: italic;
+        }
+
+        /* Animation au clic */
+        .btn-fight:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 20px rgba(220, 53, 69, 0.4);
+        }
+
+        /* On force la carte à bien remplir le slot dans l'arène */
+        .battle-slot .fighter-card {
+            max-width: 300px;
+            animation: fadeInScale 0.5s ease-out;
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .select-fighter-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            overflow: hidden;
+            border: 1px solid #edf2f7 !important;
+        }
+
+        .select-fighter-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1) !important;
+            border-color: #ff4b2b !important;
+        }
+
+        .card-img-wrapper img {
+            height: 120px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .select-fighter-card:hover img {
+            transform: scale(1.1);
+        }

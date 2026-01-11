@@ -1,0 +1,25 @@
+# ----------------------------------------------------------------------
+# CONFIGURATION DU MOTEUR DE RÉÉCRITURE
+# ----------------------------------------------------------------------
+
+# On active le moteur de réécriture d'URL
+RewriteEngine On
+
+# Empêcher le listage des dossiers (Sécurité)
+# Cela évite qu'un curieux voit les fichiers en tapant l'adresse d'un dossier
+Options -Indexes
+
+# ----------------------------------------------------------------------
+# RÉÉCRITURE DES URLS
+# ----------------------------------------------------------------------
+
+# CONDITION : Si la requête n'est pas un fichier physique existant
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# CONDITION : Si la requête n'est pas un dossier physique existant
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# RÈGLE : On envoie tout vers index.php avec le paramètre 'url'
+# [QSA] = Garde les autres paramètres (ex: ?id=5)
+# [L]   = C'est la dernière règle à appliquer, on s'arrête ici
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
