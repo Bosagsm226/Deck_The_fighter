@@ -25,15 +25,29 @@ Ce projet s'adresse aux étudiants ou développeurs souhaitant comprendre le fon
 
 | Tableau de Bord | Arène de Combat |
 |:---:|:---:|
-| ![Tableau de Bord](assets/img/screenshot_dashboard.png) | ![Arène](assets/img/screenshot_arene.png) |
+| ![Tableau de Bord](assets/screenshots/acceuil.png) | ![Arène](assets/screenshots/arene.png) |
 | *Vue d'ensemble et statistiques* | *Interface de combat* |
+
+
+
+| Affichage des personnages | Affichage des  personnages de l'ombre| Affichage des  personnages de la lumière|
+|:---:|:---:|:---:|
+| ![Affichage des personnages](assets/screenshots/affichage.png) | ![Affichage des  personnages de l'ombre](assets/screenshots/affichageOmbre.png) | ![Affichage des  personnages de la lumière](assets/screenshots/affichageLumiere.png) |
+| *page d'affichage de tout les combattants* | *page d' affichage des combattants de l'ombre* | *page d' affichage des combattants de la lumière* |
+
 
 | Création de Personnage | Victoire ! |
 |:---:|:---:|
-| ![Formulaire Ajout](assets/img/screenshot_form.png) | ![Ecran Victoire](assets/img/screenshot_victoire.png) |
+| ![Formulaire Ajout](assets/screenshots/ajout.png) | ![Ecran Victoire](assets/screenshots/victoire.png) |
 | *Ajout d'un nouveau combattant* | *Résultat d'un combat* |
 
-> *Note : Les images ci-dessus sont des exemples. Veuillez ajouter vos propres captures d'écran dans le dossier `assets/img/`.*
+| modification de personnage | suppression de personnage |
+|:---:|:---:|
+| ![pade de modification](assets/screenshots/modification.png) | ![page de suppression](assets/screenshots/suppression.png) |
+| *Modification de personnage* | *suppression de personnage* |
+
+
+> *Note : Les images ci-dessus sont des exemples. Veuillez ajouter vos propres captures d'écran dans le dossier `assets/screenshots/`.*
 
 ---
 
